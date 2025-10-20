@@ -1,0 +1,106 @@
+# Arquivos de Log
+*.log
+*.txt
+backup_log.txt
+*_backup.log
+
+# Arquivos de Backup
+*.bak
+*.sql
+*.dump
+*.gz
+*.7z
+*.zip
+*.tar
+*.tar.gz
+
+# Diretórios de Backup
+backup/
+backups/
+Backup/
+Backups/
+
+# Credenciais e Configurações Sensíveis
+*.credentials
+*.password
+*.secret
+config.local.*
+.env
+.env.local
+
+# Arquivos do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Arquivos do macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Arquivos do Linux
+*~
+.directory
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vs/
+
+# PowerShell
+*.ps1xml
+*.psc1
+
+# Arquivos de teste
+test_*.ps1
+test_*.sh
+*_test.ps1
+*_test.sh
+
+# Relatórios
+reports/
+*.report
+*.csv
+
+# Certificados e Chaves
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+
+# Arquivos específicos do projeto
+config.local.ps1
+config.local.sh
+local_settings.ps1
+local_settings.sh
+
+# Node modules (se houver scripts Node.js no futuro)
+node_modules/
+package-lock.json
+
+# Python (se houver scripts Python no futuro)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Arquivos de sistema
+.Trash-*
+.nfs*
